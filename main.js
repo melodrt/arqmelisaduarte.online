@@ -146,11 +146,11 @@ const projects = {
 
     house1:{
 
-        title:"Girardot Cundinamarca",
+        title:"Girardot, Cundinamarca",
 
         category:"Diseño Residencial",
 
-        description:"Lujosa residencia con diseño arquitectónico moderno y acabados de alta calidad.",
+        description:"Lujosa residencia de 1 nivel, con diseño arquitectónico moderno y acabados de alta calidad.",
 
         images:[
             "images/house1-1.png",
@@ -163,11 +163,11 @@ const projects = {
 
     house2:{
 
-        title:"Flandes Tolima",
+        title:"Flandes, Tolima",
 
         category:"Diseño Residencial",
 
-        description:"Residencia moderna con diseño minimalista y espacios abiertos.",
+        description:"Residencia moderna de 1 nivel, con diseño minimalista y espacios abiertos.",
 
         images:[
             "images/house2-1.png",
@@ -180,11 +180,11 @@ const projects = {
 
     house3:{
 
-        title:"Arbelaez Cundinamarca",
+        title:"Arbelaez, Cundinamarca",
 
         category:"Diseño Residencial",
 
-        description:"Residencia campestre contemporánea con diseño innovador y enfoque en sostenibilidad.",
+        description:"Residencia campestre contemporánea, de 1 nivel con diseño innovador y enfoque en sostenibilidad.",
 
         images:[
             "images/house3-1.png",
@@ -197,16 +197,74 @@ const projects = {
 
     house4:{
 
-        title:"Michigan USA",
+        title:"Cartagena de Indias, Bolivar",
 
         category:"Diseño Residencial",
 
-        description:"Residencia moderna de 2 pisos en Michigan, Estados Unidos.",
+        description:"Residencia moderna minimalista, de 1 nivel en Cartagena, Bolivar.",
 
         images:[
             "images/house4-1.png",
             "images/house4-2.png",
             "images/house4-3.png"
+        ]
+
+    },
+
+    house5:{
+
+        title:"Tampa, Florida, USA",
+
+        category:"Diseño Residencial",
+
+        description:"Residencia moderna convencional americana, de 2 niveles en Tampa, Florida, Estados Unidos.",
+
+        images:[
+            "images/house5-1.png",
+            "images/house5-2.png",
+            "images/house5-3.png",
+            "images/house5-4.png",
+            "images/house5-6.png",
+            "images/house5-7.png",
+            "images/house5-8.png",
+            "images/house5-9.png",
+            "images/house5-10.png",
+            "images/house5-11.png",
+            "images/house5-12.png",
+            "images/house5-13.png",
+            "images/house5-14.png",
+            "images/house5-15.png"
+        ]
+
+    },
+
+    house6:{
+
+        title:"Tampa, Florida, USA",
+
+        category:"Diseño Residencial",
+
+        description:"Residencia moderna de 1 nivel con diseno minimalista y espacios abiertos en Tampa, Florida, Estados Unidos.",
+
+        images:[
+            "images/house6-1.png",
+            "images/house6-2.png",
+            "images/house6-3.png"
+        ]
+    },
+
+     house7:{
+
+        title:"Lansing, Michigan, USA",
+
+        category:"Diseño Residencial",
+
+        description:"Residencia moderna convencional americana, de 2 niveles en Lansing, Michigan, Estados Unidos.",
+
+        images:[
+            "images/house7-1.png",
+            "images/house7-2.png",
+            "images/house7-3.png"
         ]
 
     }
