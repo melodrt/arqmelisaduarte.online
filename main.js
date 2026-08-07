@@ -669,3 +669,49 @@ contactForm.addEventListener("submit", function (e) {
     });
 
 });
+
+
+
+
+
+
+/* =========================================
+   VIDEO DE RECORRIDOS
+   ========================================= */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const video = document.getElementById("videoRecorridos");
+    const soundButton = document.getElementById("videoSoundButton");
+
+    if (!video || !soundButton) return;
+
+    soundButton.addEventListener("click", () => {
+
+        video.muted = !video.muted;
+
+        if (video.muted) {
+            soundButton.textContent = "🔇";
+            soundButton.setAttribute(
+                "aria-label",
+                "Activar sonido"
+            );
+        } else {
+            soundButton.textContent = "🔊";
+            soundButton.setAttribute(
+                "aria-label",
+                "Silenciar video"
+            );
+        }
+    });
+
+    /*
+     * Intentamos iniciar el video automáticamente.
+     * Los navegadores permiten autoplay cuando
+     * el video comienza sin sonido.
+     */
+    video.play().catch(() => {
+        console.log("El autoplay fue bloqueado por el navegador.");
+    });
+
+});

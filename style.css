@@ -527,7 +527,6 @@ opacity:1;
 
 
 
-
 /*================ ABOUT =================*/
 
 .section{
@@ -847,6 +846,170 @@ opacity:1;
     }
 
 }
+
+
+
+
+/* =========================================
+   VIDEO DE RECORRIDOS ARQUITECTÓNICOS
+   ========================================= */
+
+.video-recorridos {
+    width: 100%;
+    padding: 100px 5% 110px;
+    background: #000;
+    overflow: hidden;
+}
+
+.video-recorridos-header {
+    max-width: 850px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.video-recorridos-header .section-label {
+    display: block;
+    margin-bottom: 15px;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 500;
+    color: #c9a227;
+}
+
+.video-recorridos-header h2 {
+    margin: 0 0 18px;
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 400;
+    line-height: 1.1;
+    color: #fff;
+}
+
+.video-recorridos-header p {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #fff;
+}
+
+/* CONTENEDOR DEL VIDEO */
+
+.video-recorridos-container {
+    position: relative;
+    width: 90%;
+    max-width: 1500px;
+    height: 570px;
+    margin: 0 auto;
+    overflow: hidden;
+    background: #111;
+    border-radius: 4px;
+}
+
+/* VIDEO */
+
+.video-recorridos-container video {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* OVERLAY */
+
+.video-recorridos-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.05),
+        rgba(0, 0, 0, 0.15)
+    );
+}
+
+/* BOTÓN SONIDO */
+
+.video-sound-button {
+    position: absolute;
+    right: 25px;
+    bottom: 25px;
+
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+
+    background: rgba(0, 0, 0, 0.35);
+    color: #fff;
+
+    font-size: 18px;
+    cursor: pointer;
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    transition: all 0.3s ease;
+}
+
+.video-sound-button:hover {
+    background: rgba(0, 0, 0, 0.65);
+    transform: scale(1.05);
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .video-recorridos {
+        padding: 80px 4% 90px;
+    }
+
+    .video-recorridos-container {
+        width: 94%;
+        height: 450px;
+    }
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    .video-recorridos {
+        padding: 65px 20px 75px;
+    }
+
+    .video-recorridos-header {
+        margin-bottom: 30px;
+    }
+
+    .video-recorridos-header h2 {
+        font-size: 32px;
+    }
+
+    .video-recorridos-header p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .video-recorridos-container {
+        width: 100%;
+        height: 390px;
+        border-radius: 3px;
+    }
+
+    .video-sound-button {
+        right: 15px;
+        bottom: 15px;
+        width: 42px;
+        height: 42px;
+    }
+}
+
 
 
 
