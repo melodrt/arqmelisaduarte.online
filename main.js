@@ -189,7 +189,8 @@ const projects = {
         images:[
             "images/house3-1.png",
             "images/house3-2.png",
-            "images/house3-3.png"
+            "images/house3-3.png",
+            "images/house3-4.png"
         ]
 
     },
